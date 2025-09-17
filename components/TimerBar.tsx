@@ -1,4 +1,3 @@
-import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
 export default function TimerBar({ percent, time }: { percent: number; time: number }) {
